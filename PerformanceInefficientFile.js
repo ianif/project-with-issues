@@ -50,7 +50,7 @@ function usingGlobalVariables() {
 
 function inefficientSorting() {
     const unsortedArray = [5, 3, 8, 1, 2];
-    unsortedArray.sort(); // Default sort is not efficient for numbers
+    unsortedArray.sort((a, b) => a - b); // Sort numbers in ascending order
 }
 
 function synchronousAjaxCall() {
