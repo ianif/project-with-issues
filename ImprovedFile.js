@@ -37,3 +37,5 @@ class ImprovedImplementation {
         return input;
     }
 }
+
+module.exports = ImprovedImplementation;
