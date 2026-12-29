@@ -8,7 +8,7 @@ class ImprovedImplementation {
 
     processData(input) {
         // Input validation
-        if (!input || typeof input !== 'object') {
+        if (!input || typeof input !== 'object' || Array.isArray(input)) {
             throw new Error('Invalid input');
         }
 
